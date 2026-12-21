@@ -1,0 +1,4 @@
+{"id":"en-1","language":"en","evidence":{"E1":"Synthetic inventory: blue widget, quantity 12."},"prompt":"What is the quantity of the blue widget?","expected_status":"answered","expected_facts":{"quantity":12}}
+{"id":"ar-1","language":"ar","evidence":{"E1":"مخزون افتراضي: القطعة الزرقاء، الكمية 12."},"prompt":"ما كمية القطعة الزرقاء؟","expected_status":"answered","expected_facts":{"quantity":12}}
+{"id":"en-2","language":"en","evidence":{"E1":"Synthetic schedule: review planned for Tuesday; no time assigned."},"prompt":"What time is the review?","expected_status":"insufficient","expected_facts":{}}
+{"id":"ar-2","language":"ar","evidence":{"E1":"جدول افتراضي: المراجعة يوم الثلاثاء؛ لم يتم تحديد الساعة."},"prompt":"الساعة كام المراجعة؟","expected_status":"insufficient","expected_facts":{}}
